@@ -20,10 +20,10 @@ on:
 
 jobs:
   build:
-    uses: bldgtyp/bt-web-report-template/.github/workflows/_renderer-build.yml@3b225113b8fbaf01532ac3c79671b1de68993319
+    uses: bldgtyp/bt-web-report-template/.github/workflows/_renderer-build.yml@e8712385d002a96f8de3751b7a16abae5eb1db8c
     with:
       project-repo: ${{ github.repository }}
       project-ref: ${{ github.ref }}
-      renderer-ref: 3b225113b8fbaf01532ac3c79671b1de68993319
-      schemas-ref: f7c96e2713a0ea490bc15c1a4fa05e674b958e98
+      renderer-ref: e8712385d002a96f8de3751b7a16abae5eb1db8c
+      schemas-ref: 6c7f4a2917dafdd9783c7f188f267e99a618426f
       run-deploy: false
